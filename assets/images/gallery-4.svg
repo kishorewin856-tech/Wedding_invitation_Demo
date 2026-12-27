@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#F3EAE0"/>
+  <!-- Open Bible -->
+  <path d="M160 220 Q280 190 400 220 L400 440 Q280 410 160 440 Z" fill="#FFFDF8" stroke="#D4B779" stroke-width="2"/>
+  <path d="M640 220 Q520 190 400 220 L400 440 Q520 410 640 440 Z" fill="#FFFDF8" stroke="#D4B779" stroke-width="2"/>
+  <!-- Gold Wedding Rings -->
+  <circle cx="378" cy="318" r="48" stroke="#D4B779" stroke-width="7"/>
+  <circle cx="426" cy="318" r="48" stroke="#B59553" stroke-width="7"/>
+  <text x="400" y="540" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#8C734B" letter-spacing="3">RINGS &amp; HOLY BIBLE</text>
+</svg>

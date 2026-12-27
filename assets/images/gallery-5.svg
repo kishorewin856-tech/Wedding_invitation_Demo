@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#F7F0E6"/>
+  <path d="M190 490 V250 C190 130 285 75 400 75 C515 75 610 130 610 250 V490" stroke="#D4B779" stroke-width="3" fill="#FFFDF8" opacity="0.75"/>
+  <circle cx="240" cy="180" r="28" fill="#FFFFFF" stroke="#A8B39C" stroke-width="1.2"/>
+  <circle cx="400" cy="82" r="34" fill="#FFFFFF" stroke="#D4B779" stroke-width="1.5"/>
+  <circle cx="560" cy="180" r="28" fill="#FFFFFF" stroke="#A8B39C" stroke-width="1.2"/>
+  <line x1="120" y1="490" x2="680" y2="490" stroke="#D4B779" stroke-width="2"/>
+  <text x="400" y="546" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#8C734B" letter-spacing="3">FLORAL WEDDING STAGE</text>
+</svg>

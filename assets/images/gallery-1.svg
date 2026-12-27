@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#F8F1E7"/>
+  <path d="M180 560 V260 C180 130 280 70 400 70 C520 70 620 130 620 260 V560" fill="#FFFDF8" stroke="#D4B779" stroke-width="3"/>
+  <path d="M400 108 V186 M372 136 H428" stroke="#D4B779" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="350" cy="310" r="34" fill="#4A3A34" opacity="0.78"/>
+  <path d="M295 520 C295 405 322 365 350 365 C378 365 405 405 405 520 Z" fill="#3D312C" opacity="0.86"/>
+  <circle cx="450" cy="322" r="30" fill="#4A3A34" opacity="0.72"/>
+  <path d="M398 520 C406 410 426 372 450 372 C474 372 494 410 502 520 Z" fill="#FFFFFF" stroke="#D4B779" stroke-width="1.5"/>
+  <text x="400" y="576" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#8C734B" letter-spacing="3">COUPLE PORTRAIT</text>
+</svg>

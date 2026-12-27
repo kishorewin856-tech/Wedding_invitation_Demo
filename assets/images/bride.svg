@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFDF8"/>
+      <stop offset="55%" stop-color="#F5EAE4"/>
+      <stop offset="100%" stop-color="#EAD8CE"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#DEC38A"/>
+      <stop offset="100%" stop-color="#B59553"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  <circle cx="300" cy="240" r="150" fill="#FFFFFF" opacity="0.7"/>
+  <!-- Sheer veil -->
+  <path d="M220 260 C210 190 250 155 300 155 C350 155 390 190 380 260 L440 620 L160 620 Z" fill="#FFFFFF" opacity="0.65" stroke="#D4B779" stroke-width="1"/>
+  <!-- Head & hair -->
+  <ellipse cx="300" cy="295" rx="60" ry="74" fill="#4A3A34" opacity="0.8"/>
+  <!-- White lace gown -->
+  <path d="M180 695 C195 520 232 430 300 430 C368 430 405 520 420 695 Z" fill="#FFFFFF" stroke="#D4B779" stroke-width="1.5"/>
+  <!-- Pearl necklace -->
+  <path d="M268 418 Q300 448 332 418" stroke="#D4B779" stroke-width="2" stroke-dasharray="1 6" stroke-linecap="round"/>
+  <!-- White rose bouquet -->
+  <g transform="translate(300,565)">
+    <circle cx="-22" cy="-6" r="16" fill="#FFFDF8" stroke="#D4B779" stroke-width="1"/>
+    <circle cx="0" cy="-14" r="18" fill="#FFFDF8" stroke="#D4B779" stroke-width="1"/>
+    <circle cx="22" cy="-4" r="15" fill="#FFFDF8" stroke="#D4B779" stroke-width="1"/>
+    <circle cx="-8" cy="10" r="14" fill="#F8ECE9" stroke="#D8A6A0" stroke-width="1"/>
+    <circle cx="14" cy="12" r="13" fill="#FFFDF8" stroke="#A8B39C" stroke-width="1"/>
+  </g>
+  <text x="300" y="742" text-anchor="middle" font-family="Georgia, serif" font-size="26" fill="#4A3A34" letter-spacing="4">MARIA</text>
+  <text x="300" y="768" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#8C734B" letter-spacing="3">REPLACE WITH BRIDE PHOTO</text>
+</svg>

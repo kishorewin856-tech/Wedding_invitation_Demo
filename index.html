@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Joseph &amp; Maria — Christian Wedding Invitation | KSD Digital Studio</title>
+  <meta name="description" content="Together with God's blessings, Joseph &amp; Maria joyfully invite you to celebrate their Holy Matrimony on 20 February 2027 at St. Mary's Church, Coimbatore." />
+  <meta property="og:title" content="Joseph &amp; Maria — Holy Matrimony Invitation" />
+  <meta property="og:description" content="20 February 2027 · St. Mary's Church, Coimbatore. Join us in celebrating our wedding." />
+  <meta property="og:type" content="website" />
+
+  <!-- Google Fonts: English & Tamil Elegant Pairing -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Lora:ital,wght@0,400;0,500;1,400&family=Montserrat:wght@300;400;500;600&family=Noto+Sans+Tamil:wght@300;400;500;600&family=Noto+Serif+Tamil:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Floating Petals Layer -->
+  <div id="petals-container" class="petals-container" aria-hidden="true"></div>
+
+  <!-- Optional Background Music (Never autoplays) -->
+  <audio id="bg-music" loop preload="none">
+    <source src="assets/music/wedding-theme.mp3" type="audio/mpeg" />
+  </audio>
+
+  <!-- Floating Controls -->
+  <div class="floating-controls" aria-label="Invitation controls">
+    <button id="music-toggle" class="control-btn" type="button" aria-label="Play background music" title="Play / Pause Music">
+      <svg class="icon-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M9 18V5l12-2v13"></path>
+        <circle cx="6" cy="18" r="3"></circle>
+        <circle cx="18" cy="16" r="3"></circle>
+      </svg>
+      <svg class="icon-pause hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="6" y="4" width="4" height="16" rx="1"></rect>
+        <rect x="14" y="4" width="4" height="16" rx="1"></rect>
+      </svg>
+      <span class="control-label" id="music-status-label">Music</span>
+    </button>
+
+    <button id="back-to-top" class="control-btn hidden" type="button" aria-label="Back to top" title="Back to top">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polyline points="18 15 12 9 6 15"></polyline>
+      </svg>
+    </button>
+  </div>
+
+  <!-- SECTION 1: Welcome Screen (Opening Cover) -->
+  <section id="welcome-screen" class="welcome-screen" aria-label="Welcome Invitation Cover">
+    <div class="welcome-frame">
+      <!-- Delicate floral corner ornaments (inline SVG for crisp rendering) -->
+      <svg class="corner-floral top-left" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+        <path d="M12 108C12 60 36 28 108 12" stroke="#D4B779" stroke-width="1.1" stroke-linecap="round"/>
+        <path d="M22 92C28 58 48 36 86 24" stroke="#A8B39C" stroke-width="0.9" stroke-dasharray="2 3"/>
+        <circle cx="32" cy="34" r="9" fill="#FFFDF8" stroke="#D4B779" stroke-width="0.9"/>
+        <circle cx="32" cy="34" r="4" fill="#D8A6A0" opacity="0.55"/>
+        <circle cx="52" cy="22" r="5" fill="#FFFFFF" stroke="#A8B39C" stroke-width="0.8"/>
+        <circle cx="20" cy="54" r="5" fill="#FFFFFF" stroke="#A8B39C" stroke-width="0.8"/>
+        <path d="M38 40C48 44 54 50 56 58C48 54 40 48 38 40Z" fill="#A8B39C" opacity="0.45"/>
+        <path d="M24 44C18 42 12 36 10 28C18 32 24 38 24 44Z" fill="#A8B39C" opacity="0.45"/>
+      </svg>
+      <svg class="corner-floral top-right" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+        <path d="M12 108C12 60 36 28 108 12" stroke="#D4B779" stroke-width="1.1" stroke-linecap="round"/>
+        <path d="M22 92C28 58 48 36 86 24" stroke="#A8B39C" stroke-width="0.9" stroke-dasharray="2 3"/>
+        <circle cx="32" cy="34" r="9" fill="#FFFDF8" stroke="#D4B779" stroke-width="0.9"/>
+        <circle cx="32" cy="34" r="4" fill="#D8A6A0" opacity="0.55"/>
+        <circle cx="52" cy="22" r="5" fill="#FFFFFF" stroke="#A8B39C" stroke-width="0.8"/>
+        <circle cx="20" cy="54" r="5" fill="#FFFFFF" stroke="#A8B39C" stroke-width="0.8"/>
+        <path d="M38 40C48 44 54 50 56 58C48 54 40 48 38 40Z" fill="#A8B39C" opacity="0.45"/>
+        <path d="M24 44C18 42 12 36 10 28C18 32 24 38 24 44Z" fill="#A8B39C" opacity="0.45"/>
+      </svg>
+      <svg class="corner-floral bottom-left" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+        <path d="M12 108C12 60 36 28 108 12" stroke="#D4B779" stroke-width="1.1" stroke-linecap="round"/>
+        <path d="M22 92C28 58 48 36 86 24" stroke="#A8B39C" stroke-width="0.9" stroke-dasharray="2 3"/>
+        <circle cx="32" cy="34" r="9" fill="#FFFDF8" stroke="#D4B779" stroke-width="0.9"/>
+        <circle cx="32" cy="34" r="4" fill="#D8A6A0" opacity="0.55"/>
+        <circle cx="52" cy="22" r="5" fill="#FFFFFF" stroke="#A8B39C" stroke-width="0.8"/>
+        <circle cx="20" cy="54" r="5" fill="#FFFFFF" stroke="#A8B39C" stroke-width="0.8"/>
+        <path d="M38 40C48 44 54 50 56 58C48 54 40 48 38 40Z" fill="#A8B39C" opacity="0.45"/>
+      </svg>
+      <svg class="corner-floral bottom-right" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+        <path d="M12 108C12 60 36 28 108 12" stroke="#D4B779" stroke-width="1.1" stroke-linecap="round"/>
+        <path d="M22 92C28 58 48 36 86 24" stroke="#A8B39C" stroke-width="0.9" stroke-dasharray="2 3"/>
+        <circle cx="32" cy="34" r="9" fill="#FFFDF8" stroke="#D4B779" stroke-width="0.9"/>
+        <circle cx="32" cy="34" r="4" fill="#D8A6A0" opacity="0.55"/>
+        <circle cx="52" cy="22" r="5" fill="#FFFFFF" stroke="#A8B39C" stroke-width="0.8"/>
+        <circle cx="20" cy="54" r="5" fill="#FFFFFF" stroke="#A8B39C" stroke-width="0.8"/>
+        <path d="M38 40C48 44 54 50 56 58C48 54 40 48 38 40Z" fill="#A8B39C" opacity="0.45"/>
+      </svg>
+
+      <div class="welcome-content">
+        <!-- Delicate Golden Cross -->
+        <div class="cross-emblem" aria-hidden="true">
+          <svg viewBox="0 0 48 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M24 4V60M10 20H38" stroke="#D4B779" stroke-width="2" stroke-linecap="round"/>
+            <path d="M24 14L27.5 20L24 26L20.5 20L24 14Z" fill="#D4B779" opacity="0.35"/>
+            <circle cx="24" cy="4" r="2.2" fill="#D4B779"/>
+            <circle cx="10" cy="20" r="2" fill="#D4B779"/>
+            <circle cx="38" cy="20" r="2" fill="#D4B779"/>
+            <circle cx="24" cy="60" r="2.2" fill="#D4B779"/>
+          </svg>
+        </div>
+
+        <p class="invocation-text" data-config="welcome.invocation">
+          IN THE NAME OF THE FATHER, AND OF THE SON, AND OF THE HOLY SPIRIT.
+        </p>
+
+        <div class="verse-box">
+          <p class="verse-en" data-config="welcome.verseEn">“Love is patient, love is kind.”</p>
+          <p class="verse-ref" data-config="welcome.verseRefEn">– 1 Corinthians 13:4</p>
+          <p class="verse-ta tamil-text" data-config="welcome.verseTa">“அன்பு நீடிய சாந்தமும் தயவுமுள்ளது.”</p>
+          <p class="verse-ref tamil-text" data-config="welcome.verseRefTa">– 1 கொரிந்தியர் 13:4</p>
+        </div>
+
+        <div class="gold-divider" aria-hidden="true">
+          <span class="line"></span>
+          <span class="diamond"></span>
+          <span class="line"></span>
+        </div>
+
+        <h1 class="welcome-heading" data-config="welcome.headingEn">Together with God's Blessings</h1>
+        <p class="welcome-heading-ta tamil-text" data-config="welcome.headingTa">இறைவனின் ஆசீர்வாதத்துடன்</p>
+
+        <p class="welcome-message" data-config="welcome.messageEn">
+          With the blessings of God and our beloved families, we joyfully invite you to celebrate our wedding.
+        </p>
+
+        <button id="open-invitation-btn" class="btn-gold" type="button">
+          <span class="btn-en" data-config="welcome.buttonEn">OPEN INVITATION</span>
+          <span class="btn-ta tamil-text" data-config="welcome.buttonTa">அழைப்பிதழை திறக்க</span>
+        </button>
+
+        <p class="studio-credit-mini">Portfolio Demo by <span>KSD Digital Studio</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAIN INVITATION CONTENT -->
+  <main id="main-invitation" class="main-invitation">
+    <!-- Subtle Sticky Navigation -->
+    <header class="site-header" id="site-header">
+      <nav class="nav-inner" aria-label="Invitation sections">
+        <a href="#invitation" class="nav-brand">J &amp; M</a>
+        <ul class="nav-links">
+          <li><a href="#invitation">Invitation</a></li>
+          <li><a href="#couple">Couple</a></li>
+          <li><a href="#ceremony">Ceremony</a></li>
+          <li><a href="#reception">Reception</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- SECTION 2: Main Wedding Invitation -->
+    <section id="invitation" class="section invitation-section">
+      <div class="container">
+        <article class="invitation-card reveal">
+          <div class="card-inner-border">
+            <div class="cross-emblem small" aria-hidden="true">
+              <svg viewBox="0 0 48 64" fill="none">
+                <path d="M24 4V60M10 20H38" stroke="#D4B779" stroke-width="1.8" stroke-linecap="round"/>
+                <circle cx="24" cy="20" r="3" stroke="#D4B779" stroke-width="1.2" fill="#FFFDF8"/>
+              </svg>
+            </div>
+
+            <p class="eyebrow" data-config="invitation.graceEn">WITH THE GRACE OF ALMIGHTY GOD</p>
+            <p class="eyebrow-ta tamil-text" data-config="invitation.graceTa">சர்வ வல்லமையுள்ள இறைவனின் அருளாலும்</p>
+
+            <div class="dove-ornament" aria-hidden="true">
+              <svg viewBox="0 0 120 36" fill="none">
+                <path d="M12 20H46M74 20H108" stroke="#D4B779" stroke-width="0.9" opacity="0.7"/>
+                <path d="M52 22C54 15 60 11 66 13C64 17 61 20 57 22C61 23 66 23 70 20C67 25 60 27 52 22Z" fill="#D4B779" opacity="0.8"/>
+                <path d="M56 16C52 12 49 8 48 5C53 8 56 12 58 15" stroke="#D4B779" stroke-width="1.1" stroke-linecap="round"/>
+              </svg>
+            </div>
+
+            <p class="invite-lead" data-config="invitation.familiesEn">Together with their loving families,</p>
+            <p class="invite-lead-ta tamil-text" data-config="invitation.familiesTa">இரு குடும்பத்தினரின் அன்பான ஆசீர்வாதத்துடன்</p>
+
+            <p class="invite-text" data-config="invitation.inviteLineEn">
+              We joyfully invite you to witness and celebrate the Holy Matrimony of
+            </p>
+            <p class="invite-text-ta tamil-text" data-config="invitation.inviteLineTa">
+              இறைவனின் முன்னிலையில் திருமண பந்தத்தில் இணையவிருக்கும்
+            </p>
+
+            <div class="couple-names-hero">
+              <h2 class="couple-name-en" data-config="couple.displayTitleEn">JOSEPH &amp; MARIA</h2>
+              <p class="couple-name-ta tamil-text" data-config="couple.displayTitleTa">ஜோசப் &amp; மரியா</p>
+            </div>
+
+            <div class="gold-divider" aria-hidden="true">
+              <span class="line"></span>
+              <span class="diamond"></span>
+              <span class="line"></span>
+            </div>
+
+            <p class="sacrament-title" data-config="invitation.sacramentEn">THE SACRAMENT OF HOLY MATRIMONY</p>
+            <p class="sacrament-title-ta tamil-text" data-config="invitation.sacramentTa">திருமணத் திருவிழா</p>
+
+            <p class="invite-closing" data-config="invitation.closingNoteEn">
+              Your gracious presence and blessings will make our special day even more meaningful.
+            </p>
+            <p class="invite-closing-ta tamil-text" data-config="invitation.closingNoteTa">
+              தங்களின் வருகையும் வாழ்த்துகளும் எங்கள் வாழ்வின் இந்த இனிய நாளை மேலும் சிறப்பாக்கும்.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION 3: Meet the Couple -->
+    <section id="couple" class="section couple-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">Bride &amp; Groom</p>
+          <h2 class="section-title">Meet the Couple</h2>
+          <p class="section-title-ta tamil-text">மணமக்கள்</p>
+        </div>
+
+        <div class="couple-grid reveal">
+          <!-- Groom Card -->
+          <div class="portrait-card">
+            <div class="portrait-frame">
+              <img id="groom-photo" src="assets/images/groom.svg" alt="Joseph — Groom" loading="lazy" />
+            </div>
+            <h3 class="person-name" data-config="couple.groom.nameEn">Joseph</h3>
+            <p class="person-name-ta tamil-text" data-config="couple.groom.nameTa">ஜோசப்</p>
+            <p class="person-role" data-config="couple.groom.titleEn">Groom</p>
+            <p class="person-bio" data-config="couple.groom.bioEn">Son of Mr. &amp; Mrs. David</p>
+            <p class="person-bio-ta tamil-text" data-config="couple.groom.bioTa">திரு. மற்றும் திருமதி. டேவிட் அவர்களின் மகன்</p>
+          </div>
+
+          <!-- Center Wedding Rings Emblem -->
+          <div class="rings-connector" aria-hidden="true">
+            <svg viewBox="0 0 96 64" fill="none">
+              <circle cx="38" cy="34" r="18" stroke="#D4B779" stroke-width="2.2"/>
+              <circle cx="58" cy="34" r="18" stroke="#D4B779" stroke-width="2.2"/>
+              <path d="M48 16L51 11L48 6L45 11L48 16Z" fill="#D8A6A0" opacity="0.85"/>
+              <path d="M48 4V2M41 7L39 5M55 7L57 5" stroke="#D4B779" stroke-width="1.2" stroke-linecap="round"/>
+            </svg>
+          </div>
+
+          <!-- Bride Card -->
+          <div class="portrait-card">
+            <div class="portrait-frame">
+              <img id="bride-photo" src="assets/images/bride.svg" alt="Maria — Bride" loading="lazy" />
+            </div>
+            <h3 class="person-name" data-config="couple.bride.nameEn">Maria</h3>
+            <p class="person-name-ta tamil-text" data-config="couple.bride.nameTa">மரியா</p>
+            <p class="person-role" data-config="couple.bride.titleEn">Bride</p>
+            <p class="person-bio" data-config="couple.bride.bioEn">Daughter of Mr. &amp; Mrs. Samuel</p>
+            <p class="person-bio-ta tamil-text" data-config="couple.bride.bioTa">திரு. மற்றும் திருமதி. சாமுவேல் அவர்களின் மகள்</p>
+          </div>
+        </div>
+
+        <div class="couple-quote reveal">
+          <p class="quote-en" data-config="couple.quoteEn">“Two hearts, one promise, one beautiful journey.”</p>
+          <p class="quote-ta tamil-text" data-config="couple.quoteTa">“இரு இதயங்கள், ஓர் உறுதிமொழி, ஓர் அழகான வாழ்க்கைப் பயணம்.”</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: Wedding Ceremony Details -->
+    <section id="ceremony" class="section ceremony-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">Holy Matrimony</p>
+          <h2 class="section-title" data-config="ceremony.headingEn">THE WEDDING CELEBRATION</h2>
+          <p class="section-title-ta tamil-text" data-config="ceremony.headingTa">திருமண நிகழ்ச்சி விவரங்கள்</p>
+        </div>
+
+        <div class="details-grid reveal">
+          <div class="detail-card">
+            <div class="detail-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="18" rx="2"></rect>
+                <line x1="16" y1="2" x2="16" y2="6"></line>
+                <line x1="8" y1="2" x2="8" y2="6"></line>
+                <line x1="3" y1="10" x2="21" y2="10"></line>
+              </svg>
+            </div>
+            <h3>Date</h3>
+            <p class="detail-main" data-config="ceremony.dateEn">20 February 2027, Saturday</p>
+            <p class="detail-ta tamil-text">நாள்: <span data-config="ceremony.dateTa">20 பிப்ரவரி 2027</span></p>
+          </div>
+
+          <div class="detail-card">
+            <div class="detail-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9"></circle>
+                <polyline points="12 7 12 12 15 15"></polyline>
+              </svg>
+            </div>
+            <h3>Time</h3>
+            <p class="detail-main" data-config="ceremony.timeEn">10:00 AM</p>
+            <p class="detail-ta tamil-text">நேரம்: <span data-config="ceremony.timeTa">காலை 10:00 மணி</span></p>
+          </div>
+
+          <div class="detail-card">
+            <div class="detail-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2v4M10 4h4"></path>
+                <path d="M5 21V11l7-5 7 5v10"></path>
+                <path d="M9 21v-5a3 3 0 0 1 6 0v5"></path>
+                <line x1="3" y1="21" x2="21" y2="21"></line>
+              </svg>
+            </div>
+            <h3>Church</h3>
+            <p class="detail-main" data-config="ceremony.venueEn">St. Mary's Church</p>
+            <p class="detail-ta tamil-text">தேவாலயம்: <span data-config="ceremony.venueTa">புனித மரியாள் ஆலயம்</span></p>
+          </div>
+
+          <div class="detail-card">
+            <div class="detail-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+            </div>
+            <h3>Location</h3>
+            <p class="detail-main" data-config="ceremony.locationEn">Coimbatore, Tamil Nadu, India</p>
+            <p class="detail-ta tamil-text">இடம்: <span data-config="ceremony.locationTa">கோயம்புத்தூர்.</span></p>
+          </div>
+        </div>
+
+        <div class="section-action reveal">
+          <a id="ceremony-map-link" href="#" target="_blank" rel="noopener noreferrer" class="btn-outline-gold">
+            <span data-config="ceremony.mapButtonEn">VIEW CHURCH LOCATION</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: Wedding Reception -->
+    <section id="reception" class="section reception-section">
+      <div class="container">
+        <div class="reception-card reveal">
+          <div class="section-header">
+            <p class="section-eyebrow">Evening Celebration</p>
+            <h2 class="section-title" data-config="reception.headingEn">THE RECEPTION</h2>
+            <p class="section-title-ta tamil-text" data-config="reception.headingTa">திருமண வரவேற்பு</p>
+          </div>
+
+          <div class="reception-details">
+            <div class="reception-item">
+              <span class="label">Date · நாள்</span>
+              <p class="value" data-config="reception.dateEn">20 February 2027</p>
+              <p class="value-ta tamil-text" data-config="reception.dateTa">20 பிப்ரவரி 2027</p>
+            </div>
+
+            <div class="reception-divider" aria-hidden="true"></div>
+
+            <div class="reception-item">
+              <span class="label">Time · நேரம்</span>
+              <p class="value" data-config="reception.timeEn">6:00 PM onwards</p>
+              <p class="value-ta tamil-text" data-config="reception.timeTa">மாலை 6:00 மணி முதல்</p>
+            </div>
+
+            <div class="reception-divider" aria-hidden="true"></div>
+
+            <div class="reception-item">
+              <span class="label">Venue · இடம்</span>
+              <p class="value" data-config="reception.venueEn">Royal Celebration Hall</p>
+              <p class="value-ta tamil-text" data-config="reception.venueTa">ராயல் செலிப்ரேஷன் ஹால்</p>
+              <p class="sub-value" data-config="reception.locationEn">Coimbatore, Tamil Nadu, India</p>
+            </div>
+          </div>
+
+          <div class="section-action">
+            <a id="reception-map-link" href="#" target="_blank" rel="noopener noreferrer" class="btn-outline-gold">
+              <span data-config="reception.mapButtonEn">VIEW RECEPTION LOCATION</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: Countdown -->
+    <section id="countdown" class="section countdown-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">Save the Date</p>
+          <h2 class="section-title" data-config="countdown.headingEn">COUNTING THE DAYS TO FOREVER</h2>
+          <p class="section-title-ta tamil-text" data-config="countdown.headingTa">எங்கள் வாழ்வின் இனிய நாளை எதிர்நோக்கி</p>
+        </div>
+
+        <div id="countdown-grid" class="countdown-grid reveal" aria-live="polite">
+          <div class="countdown-box">
+            <span id="cd-days" class="countdown-number">00</span>
+            <span class="countdown-label">Days</span>
+          </div>
+          <div class="countdown-box">
+            <span id="cd-hours" class="countdown-number">00</span>
+            <span class="countdown-label">Hours</span>
+          </div>
+          <div class="countdown-box">
+            <span id="cd-minutes" class="countdown-number">00</span>
+            <span class="countdown-label">Minutes</span>
+          </div>
+          <div class="countdown-box">
+            <span id="cd-seconds" class="countdown-number">00</span>
+            <span class="countdown-label">Seconds</span>
+          </div>
+        </div>
+
+        <div id="countdown-complete" class="countdown-complete hidden">
+          <p data-config="countdown.completedMessageEn">Today marks the beginning of forever.</p>
+          <p class="tamil-text" data-config="countdown.completedMessageTa">இன்று எங்கள் வாழ்வின் அழகான பயணம் தொடங்குகிறது.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 7: Family Invitation -->
+    <section id="family" class="section family-section">
+      <div class="container">
+        <div class="family-card reveal">
+          <p class="section-eyebrow">With Blessings</p>
+          <h2 class="section-title" data-config="families.headingEn">WITH LOVE FROM OUR FAMILIES</h2>
+          <p class="section-title-ta tamil-text" data-config="families.headingTa">அன்புடன் அழைக்கும் குடும்பத்தினர்</p>
+
+          <div class="family-grid">
+            <div class="family-group">
+              <span class="family-label" data-config="families.groomParentsLabelEn">Groom's Parents</span>
+              <h3 data-config="families.groomParentsEn">Mr. &amp; Mrs. David</h3>
+              <p class="tamil-text" data-config="families.groomParentsTa">திரு. மற்றும் திருமதி. டேவிட்</p>
+            </div>
+
+            <div class="family-cross" aria-hidden="true">✝</div>
+
+            <div class="family-group">
+              <span class="family-label" data-config="families.brideParentsLabelEn">Bride's Parents</span>
+              <h3 data-config="families.brideParentsEn">Mr. &amp; Mrs. Samuel</h3>
+              <p class="tamil-text" data-config="families.brideParentsTa">திரு. மற்றும் திருமதி. சாமுவேல்</p>
+            </div>
+          </div>
+
+          <div class="gold-divider" aria-hidden="true">
+            <span class="line"></span>
+            <span class="diamond"></span>
+            <span class="line"></span>
+          </div>
+
+          <p class="family-message" data-config="families.messageEn">
+            With the love and blessings of our parents, we invite you to join us as we begin a beautiful new chapter of life.
+          </p>
+          <p class="family-message-ta tamil-text" data-config="families.messageTa">
+            எங்கள் பெற்றோரின் அன்பும் ஆசீர்வாதமும் நிறைந்த இந்நாளில், எங்களுடன் இணைந்து மகிழ்ச்சியைப் பகிர்ந்துகொள்ள அன்புடன் அழைக்கிறோம்.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 8: Photo Gallery -->
+    <section id="gallery" class="section gallery-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">Cherished Moments</p>
+          <h2 class="section-title">Photo Gallery</h2>
+          <p class="section-title-ta tamil-text">இனிய நினைவுகள்</p>
+        </div>
+
+        <div id="gallery-grid" class="gallery-grid reveal">
+          <!-- Populated dynamically from js/config.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 9: Blessings and Closing Message -->
+    <section id="blessings" class="section closing-section">
+      <div class="container">
+        <div class="closing-card reveal">
+          <div class="cross-emblem small" aria-hidden="true">
+            <svg viewBox="0 0 48 64" fill="none">
+              <path d="M24 4V60M10 20H38" stroke="#D4B779" stroke-width="1.8" stroke-linecap="round"/>
+              <circle cx="24" cy="20" r="3" stroke="#D4B779" stroke-width="1.2" fill="#FFFDF8"/>
+            </svg>
+          </div>
+
+          <blockquote class="closing-verse-en" data-config="closing.verseEn">
+            “WHAT GOD HAS JOINED TOGETHER, LET NO ONE SEPARATE.”
+          </blockquote>
+          <p class="closing-ref" data-config="closing.verseRefEn">– MATTHEW 19:6</p>
+
+          <blockquote class="closing-verse-ta tamil-text" data-config="closing.verseTa">
+            “ஆகையால் தேவன் இணைத்ததை மனுஷன் பிரிக்காதிருக்கக்கடவன்.”
+          </blockquote>
+          <p class="closing-ref tamil-text" data-config="closing.verseRefTa">– மத்தேயு 19:6</p>
+
+          <div class="gold-divider" aria-hidden="true">
+            <span class="line"></span>
+            <span class="diamond"></span>
+            <span class="line"></span>
+          </div>
+
+          <p class="presence-en" data-config="closing.presenceEn">YOUR PRESENCE IS OUR GREATEST BLESSING.</p>
+          <p class="presence-ta tamil-text" data-config="closing.presenceTa">தங்களின் வருகையே எங்களுக்கு மிகப்பெரிய ஆசீர்வாதம்.</p>
+
+          <div class="signoff">
+            <p data-config="closing.signOffEn">With Love,</p>
+            <h2 data-config="closing.namesEn">Joseph &amp; Maria</h2>
+            <p class="and-families" data-config="closing.andFamiliesEn">And Our Families</p>
+          </div>
+        </div>
+      </div>
+
+      <footer class="site-footer">
+        <p>Crafted with grace by <strong>KSD Digital Studio</strong> · Portfolio Demo</p>
+      </footer>
+    </section>
+  </main>
+
+  <!-- Gallery Lightbox Modal -->
+  <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true" aria-label="Image Preview">
+    <button id="lightbox-close" class="lightbox-btn lightbox-close" type="button" aria-label="Close image">&times;</button>
+    <button id="lightbox-prev" class="lightbox-btn lightbox-prev" type="button" aria-label="Previous image">&#10094;</button>
+    <figure class="lightbox-figure">
+      <img id="lightbox-img" src="" alt="" />
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+    <button id="lightbox-next" class="lightbox-btn lightbox-next" type="button" aria-label="Next image">&#10095;</button>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

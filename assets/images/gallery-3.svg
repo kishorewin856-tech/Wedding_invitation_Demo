@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#FAF4EC"/>
+  <ellipse cx="400" cy="300" rx="220" ry="150" fill="#FFFDF8" opacity="0.9"/>
+  <g transform="translate(400,285)">
+    <circle cx="-75" cy="10" r="46" fill="#FFFFFF" stroke="#D4B779" stroke-width="1.5"/>
+    <circle cx="0" cy="-22" r="56" fill="#FFFFFF" stroke="#D4B779" stroke-width="1.5"/>
+    <circle cx="80" cy="8" r="44" fill="#FFFFFF" stroke="#D4B779" stroke-width="1.5"/>
+    <circle cx="-30" cy="34" r="36" fill="#F6E8E5" stroke="#D8A6A0" stroke-width="1.5"/>
+    <circle cx="38" cy="36" r="34" fill="#FFFFFF" stroke="#A8B39C" stroke-width="1.5"/>
+    <circle cx="0" cy="-22" r="14" fill="#D4B779" opacity="0.28"/>
+  </g>
+  <text x="400" y="540" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#8C734B" letter-spacing="3">WHITE ROSES &amp; FLORALS</text>
+</svg>

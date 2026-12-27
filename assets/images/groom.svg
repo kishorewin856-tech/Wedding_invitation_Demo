@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FBF5EC"/>
+      <stop offset="55%" stop-color="#EDE2D1"/>
+      <stop offset="100%" stop-color="#E2D3BE"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#DEC38A"/>
+      <stop offset="100%" stop-color="#B59553"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  <circle cx="300" cy="240" r="145" fill="#FFFDF8" opacity="0.55"/>
+  <!-- Elegant portrait silhouette -->
+  <ellipse cx="300" cy="300" rx="64" ry="78" fill="#4A3A34" opacity="0.82"/>
+  <path d="M168 690 C168 510 220 435 300 435 C380 435 432 510 432 690 Z" fill="#3D312C" opacity="0.88"/>
+  <!-- Shirt V & bow tie -->
+  <polygon points="300,520 264,442 336,442" fill="#FFFDF8"/>
+  <polygon points="300,468 282,458 282,478" fill="#4A3A34"/>
+  <polygon points="300,468 318,458 318,478" fill="#4A3A34"/>
+  <circle cx="300" cy="468" r="5" fill="url(#gold)"/>
+  <!-- White rose boutonniere -->
+  <circle cx="352" cy="528" r="11" fill="#FFFDF8" stroke="#D4B779" stroke-width="1.5"/>
+  <circle cx="352" cy="528" r="4" fill="#D8A6A0" opacity="0.7"/>
+  <!-- Frame text -->
+  <text x="300" y="742" text-anchor="middle" font-family="Georgia, serif" font-size="26" fill="#4A3A34" letter-spacing="4">JOSEPH</text>
+  <text x="300" y="768" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#8C734B" letter-spacing="3">REPLACE WITH GROOM PHOTO</text>
+</svg>
